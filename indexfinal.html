@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Will you be my Valentine? 💖</title>
+    <style>
+        body {
+            text-align: center;
+            font-family: 'Helvetica', sans-serif;
+            background-image: url('bg.png'); /* your background image */
+            background-size: cover;
+            background-position: center;
+            color: rgb(245, 0, 147);
+            margin: 0;
+            height: 100vh;
+        }
+
+        h1 {
+            font-size: 50px;
+            margin-top: 50px;
+            text-shadow: 2px 2px 5px #000;
+        }
+
+        #yesBtn, #noBtn {
+            padding: 15px 30px;
+            font-size: 25px;
+            margin: 15px;
+            cursor: pointer;
+            border: none;
+            border-radius: 15px;
+            transition: all 0.3s ease;
+        }
+
+        #yesBtn {
+            background-color: #ff4d6d;
+            color: white;
+            box-shadow: 0 0 10px #ff4d6d;
+        }
+
+        #yesBtn:hover {
+            transform: scale(1.2);
+        }
+
+        #noBtn {
+            background-color: gray;
+            color: white;
+            position: relative;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>WILL YOU BE MY VALENTINE DATE, MY DEYDEY KO MAHAL???🤗💖</h1>
+
+    <button id="yesBtn">YES PO BABY, NO PROBLEM❤️</button>
+    <button id="noBtn">NO, AYAW KO NGA😢</button>
+
+    <script>
+        let yesBtn = document.getElementById("yesBtn");
+        let noBtn = document.getElementById("noBtn");
+        let size = 25;
+
+        // NO button umiilag kapag lalapitan
+        noBtn.addEventListener("mouseover", function() {
+            let x = Math.random() * (window.innerWidth - noBtn.offsetWidth);
+            let y = Math.random() * (window.innerHeight - noBtn.offsetHeight);
+            noBtn.style.position = "absolute";
+            noBtn.style.left = x + "px";
+            noBtn.style.top = y + "px";
+
+            // YES button lumalaki
+            size += 2;
+            yesBtn.style.fontSize = size + "px";
+        });
+
+        // YES button click
+        yesBtn.addEventListener("click", function() {
+            document.body.innerHTML = `
+                <h1>YAYYY!! 💕 YAHUUUUUUU, I LOVE YOU MORE MY LOVEY KO, GRRRRRR😭❤️</h1>
+            `;
+        });
+    </script>
+</body>
+</html>
